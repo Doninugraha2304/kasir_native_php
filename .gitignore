@@ -1,0 +1,23 @@
+# Sistem Kasir Restoran — .gitignore
+
+# Konfigurasi sensitif (opsional, uncomment jika ingin exclude)
+# config/database.php
+
+# PHP cache & logs
+*.log
+*.cache
+/storage/logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+
+# Setup script (auto-deleted, tapi jaga-jaga)
+setup_db.php
